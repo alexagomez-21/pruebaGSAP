@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    overflow-x: hidden;
+}
+
+.section{
+    height: 100vh; /*Toda la pantalla el tamaño*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.section-1{ background: rgb(255, 220, 170);}
+.section-2{ background: rgb(200, 206, 255);}
+.section-3{ background: rgb(224, 255, 187);}
+.section-4{ background: rgb(255, 193, 193);}
+
+.shape-fixed{
+    position:fixed;
+    top: 15%;
+    left: 10%;
+    width: 100px;
+    height: 100px;
+    margin-top: -90px;
+    margin-left: -90px;
+
+    background: white;
+    border: 6px solid black;
+
+    border-radius: 0%;
+    transform: rotate (0deg);
+    z-index: 10000;
+}
+
+.shape-top{
+    width: 100px;
+    height: 100px;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
